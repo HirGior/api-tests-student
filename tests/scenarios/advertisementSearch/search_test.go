@@ -24,7 +24,7 @@ const (
 	description     = "Тестовое объявление для поиска по подстроке и регистру."
 	price           = 12500.50
 	quantity        = 2
-	photoPath       = "../../../testdata/bicycle.png"
+	photoPath       = "testdata/bicycle.png"
 )
 
 type TestSuite struct {

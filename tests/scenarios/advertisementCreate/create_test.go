@@ -14,7 +14,7 @@ const (
 	description = "Велосипед с фотографией для автоматической проверки создания объявления."
 	price       = 12500.50
 	quantity    = 2
-	photoPath   = "../../../testdata/bicycle.png"
+	photoPath   = "testdata/bicycle.png"
 )
 
 func (s *TestSuite) TestCreateAdvertisementWithAllParameters() {

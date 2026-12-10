@@ -13,7 +13,7 @@ const (
 	description = "Тестовое объявление для проверки добавления и удаления из избранного."
 	price       = 15000.50
 	quantity    = 2
-	photoPath   = "../../../testdata/bicycle.png"
+	photoPath   = "testdata/bicycle.png"
 )
 
 func (s *TestSuite) TestFavoritesAddAndRemove() {
